@@ -8,6 +8,8 @@ The app calls existing Solana programs. There is no custom Rust or Anchor progra
 
 Built by **[0xF1](https://fone.cc)**. More projects and writing at **[fone.cc](https://fone.cc)**. If you find this useful, a [Star on GitHub](https://github.com/fonecc/solana-token-manager) is appreciated.
 
+📖 **Companion Guide:** Read the full [Solana SPL Token & Raydium AMM Guide](https://fone.cc/guides/solana-spl-token-raydium-amm/?utm_source=github&utm_medium=referral&utm_campaign=solana_token_manager_20261205&utm_content=readme) alongside this interactive workspace.
+
 ## Screenshots
 
 Learning workspace: course navigation and the Prepare → Act → Verify workflow.
