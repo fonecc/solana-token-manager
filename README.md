@@ -157,4 +157,4 @@ Bug reports and fixes are welcome on [GitHub](https://github.com/fonecc/solana-t
 
 Some legacy protocol SDK dependencies still have unresolved advisories. This repo has not passed a security audit.
 
-There is no `LICENSE` file yet. Licensing terms have not been specified.
+This project is licensed under the [MIT License](LICENSE).
