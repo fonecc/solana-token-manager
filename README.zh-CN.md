@@ -1,5 +1,7 @@
 # Solana Token Lab
 
+[![Quality checks](https://github.com/fonecc/solana-token-manager/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/fonecc/solana-token-manager/actions/workflows/ci.yml?query=branch%3Amain)
+
 [English](README.md) · 简体中文
 
 用 Next.js、React 和 TypeScript 写的 Solana 代币应用。从创建 Mint、管理余额和权限、设置元数据，到流动性池和兑换，都可以在页面里操作。每个功能都写了相关账户的说明，以及操作后该去链上核对什么。
@@ -10,9 +12,9 @@
 
 ## 界面预览
 
-学习总览：课程导航与「准备 → 操作 → 验证」流程。
+**15 秒操作演示：** 设置 SPL Token 精度，再查看 Raydium 建池前的 OpenBook 市场准备步骤。演示不提交交易。
 
-![学习总览：课程导航与「准备 → 操作 → 验证」流程。](screenshots/learning-overview.png)
+![**15 秒操作演示：** 设置 SPL Token 精度，再查看 Raydium 建池前的 OpenBook 市场准备步骤。演示不提交交易。](screenshots/token-and-pool-demo.gif)
 
 Raydium 建池课程：先准备 OpenBook 市场，再向 AMM V4 池投入资产。
 

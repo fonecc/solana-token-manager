@@ -1,5 +1,7 @@
 # Solana Token Lab
 
+[![Quality checks](https://github.com/fonecc/solana-token-manager/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/fonecc/solana-token-manager/actions/workflows/ci.yml?query=branch%3Amain)
+
 English · [简体中文](README.zh-CN.md)
 
 A Solana token app built with Next.js, React, and TypeScript. Create a mint, manage balances and authorities, set metadata, then work through liquidity pools and swaps. Each operation includes an explanation of the accounts involved and what to check on-chain afterward.
@@ -12,9 +14,9 @@ Built by **[0xF1](https://fone.cc)**. More projects and writing at **[fone.cc](h
 
 ## Screenshots
 
-Learning workspace: course navigation and the Prepare → Act → Verify workflow.
+**15-second walkthrough:** set SPL Token precision, then review the OpenBook market prerequisite for a Raydium pool. No transactions are submitted.
 
-![Learning workspace: course navigation and the Prepare → Act → Verify workflow.](screenshots/learning-overview.png)
+![**15-second walkthrough:** set SPL Token precision, then review the OpenBook market prerequisite for a Raydium pool. No transactions are submitted.](screenshots/token-and-pool-demo.gif)
 
 Raydium pool lesson: prepare an OpenBook market before funding an AMM V4 pool.
 
